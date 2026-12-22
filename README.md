@@ -55,7 +55,9 @@ Only track existing wow instances for better performace.
 
 # License
 
-**Wow Tools** is released under the terms of Apache License, Version 2.0. Please refer to the LICENSE file.
+The **Wow Tools** project code and documentation are licensed under [MITNC-1.0](LICENSE).
+
+Earlier revisions were released under [Apache-2.0](https://github.com/OSTnm/wow_tools/blob/32bebb36ff9a7939825a099ffd62713a8e14b883/LICENSE).
 
 - - -
 
